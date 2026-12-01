@@ -2,8 +2,366 @@
  "title": "2026년 모션그래픽2",
  "subtitle": "3면 몰입형 미디어아트 주차별 작품",
  "base": "",
- "updated": "2026-11-25 18:09",
+ "updated": "2026-12-01 17:13",
  "weeks": [
+  {
+   "id": "2026.11.30",
+   "label": "11월 30일",
+   "classes": [
+    {
+     "id": "오전반",
+     "works": [
+      {
+       "name": "공민지",
+       "title": "모네의 수련",
+       "file": "오전반/공민지_모네의 수련.html",
+       "size": 27998,
+       "ver": "",
+       "scenes": 0,
+       "dur": 0,
+       "audio": false,
+       "error": "3면 스튜디오 작품 파일이 아님"
+      },
+      {
+       "name": "구세희",
+       "title": "금붕어",
+       "file": "오전반/구세희_금붕어_v1.html",
+       "size": 762644,
+       "ver": "v3.4",
+       "scenes": 14,
+       "dur": 75.1,
+       "audio": false
+      },
+      {
+       "name": "김경난",
+       "title": "시선잠식",
+       "file": "오전반/김경난_시선잠식.html",
+       "size": 8743987,
+       "ver": "v3.5",
+       "scenes": 10,
+       "dur": 51.0,
+       "audio": true
+      },
+      {
+       "name": "김민욱",
+       "title": "year end",
+       "file": "오전반/김민욱_year_end.html",
+       "size": 13970021,
+       "ver": "v3.4",
+       "scenes": 15,
+       "dur": 65.3,
+       "audio": true
+      },
+      {
+       "name": "김상은",
+       "title": "SUPERNATURAL",
+       "file": "오전반/김상은_SUPERNATURAL.html",
+       "size": 6187281,
+       "ver": "v3.5",
+       "scenes": 6,
+       "dur": 27.0,
+       "audio": true
+      },
+      {
+       "name": "김아진",
+       "title": "환상",
+       "file": "오전반/김아진_환상_3면스튜디오_v3 (1).html",
+       "size": 9010575,
+       "ver": "v3.2",
+       "scenes": 2,
+       "dur": 19.0,
+       "audio": true
+      },
+      {
+       "name": "김효원",
+       "title": "With",
+       "file": "오전반/김효원_With_v1.html",
+       "size": 2973504,
+       "ver": "v3.5",
+       "scenes": 8,
+       "dur": 78.2,
+       "audio": true
+      },
+      {
+       "name": "문지윤",
+       "title": "LAST SIGNAL",
+       "file": "오전반/문지윤_LAST_SIGNAL.html",
+       "size": 24238273,
+       "ver": "v3.4",
+       "scenes": 11,
+       "dur": 93.6,
+       "audio": true
+      },
+      {
+       "name": "박하은",
+       "title": "바다의 숨",
+       "file": "오전반/박하은.html",
+       "size": 3358993,
+       "ver": "v3.2",
+       "scenes": 1,
+       "dur": 119.0,
+       "audio": true
+      },
+      {
+       "name": "서원미",
+       "title": "눈이 속는 순간",
+       "file": "오전반/서원미_눈이_속는_순간.html",
+       "size": 11478139,
+       "ver": "v3.5",
+       "scenes": 8,
+       "dur": 97.1,
+       "audio": true
+      },
+      {
+       "name": "이규안",
+       "title": "THE HIDDEN ANGEL",
+       "file": "오전반/이규안_THE_HIDDEN_ANGEL_3면스튜디오_v3.html",
+       "size": 7776885,
+       "ver": "v3",
+       "scenes": 3,
+       "dur": 34.0,
+       "audio": true
+      },
+      {
+       "name": "이다진",
+       "title": "빛의 행렬",
+       "file": "오전반/이다진_빛의_행렬.html",
+       "size": 6016881,
+       "ver": "v3.5",
+       "scenes": 1,
+       "dur": 94.7,
+       "audio": true
+      },
+      {
+       "name": "이수빈",
+       "title": "출구 없는 전시실",
+       "file": "오전반/이수빈_출구 없는 전시실.html",
+       "size": 511667,
+       "ver": "v3.4",
+       "scenes": 3,
+       "dur": 40.0,
+       "audio": false
+      },
+      {
+       "name": "이연정",
+       "title": "HIGH FOREVER",
+       "file": "오전반/이연정_HIGH_FOREVER.html",
+       "size": 25220985,
+       "ver": "v3.4",
+       "scenes": 18,
+       "dur": 60.0,
+       "audio": true
+      },
+      {
+       "name": "이영경",
+       "title": "손세이셔널",
+       "file": "오전반/이영경_손세이셔널.html",
+       "size": 85567675,
+       "ver": "v3.7",
+       "scenes": 8,
+       "dur": 100.0,
+       "audio": true
+      },
+      {
+       "name": "이태빈",
+       "title": "계절범죄",
+       "file": "오전반/이태빈_계절범죄.html",
+       "size": 5236060,
+       "ver": "v3.4",
+       "scenes": 3,
+       "dur": 60.0,
+       "audio": true
+      },
+      {
+       "name": "이태현",
+       "title": "HUMANITY",
+       "file": "오전반/이태현_HUMANITY.html",
+       "size": 37752587,
+       "ver": "v3",
+       "scenes": 9,
+       "dur": 107.3,
+       "audio": true
+      },
+      {
+       "name": "전하진",
+       "title": "CYCLE",
+       "file": "오전반/전하진_CYCLE.html",
+       "size": 5019391,
+       "ver": "v3",
+       "scenes": 9,
+       "dur": 119.0,
+       "audio": true
+      },
+      {
+       "name": "최자인",
+       "title": "할로윈의 밤",
+       "file": "오전반/최자인_할로윈의_밤_v6.html",
+       "size": 3358738,
+       "ver": "v3.4",
+       "scenes": 3,
+       "dur": 24.0,
+       "audio": true
+      },
+      {
+       "name": "한사랑",
+       "title": "Perfect Strangers",
+       "file": "오전반/한사랑_Perfect_Strangers_v15.html",
+       "size": 1338461,
+       "ver": "v3.4",
+       "scenes": 21,
+       "dur": 109.4,
+       "audio": false
+      },
+      {
+       "name": "형태가",
+       "title": "사라진 자리에서 김도현",
+       "file": "오전반/형태가_사라진_자리에서_김도현_.html",
+       "size": 1528509,
+       "ver": "v3.4",
+       "scenes": 8,
+       "dur": 120.0,
+       "audio": false
+      }
+     ]
+    },
+    {
+     "id": "오후반",
+     "works": [
+      {
+       "name": "권민경",
+       "title": "CANDY AND ANDY",
+       "file": "오후반/권민경_CANDY_AND_ANDY.html",
+       "size": 7194183,
+       "ver": "v3.5",
+       "scenes": 6,
+       "dur": 70.3,
+       "audio": true
+      },
+      {
+       "name": "김가빈",
+       "title": "동물농장",
+       "file": "오후반/김가빈_동물농장_20240111.html",
+       "size": 365022,
+       "ver": "v3.4",
+       "scenes": 2,
+       "dur": 32.0,
+       "audio": false
+      },
+      {
+       "name": "김서현",
+       "title": "The River That Remem",
+       "file": "오후반/김서현_The_River_That_Remem_3면스튜디오_v3.html",
+       "size": 261001,
+       "ver": "v3.2",
+       "scenes": 3,
+       "dur": 64.0,
+       "audio": false
+      },
+      {
+       "name": "박지예",
+       "title": "KOLOK COLOK",
+       "file": "오후반/박지예_KOLOK_COLOK.html",
+       "size": 1253226,
+       "ver": "v3.5",
+       "scenes": 6,
+       "dur": 92.0,
+       "audio": false
+      },
+      {
+       "name": "박현빈",
+       "title": "world.execute(me);",
+       "file": "오후반/박현빈_world.execute(me);.html",
+       "size": 6565363,
+       "ver": "v3.5",
+       "scenes": 10,
+       "dur": 147.9,
+       "audio": true
+      },
+      {
+       "name": "백채민",
+       "title": "한입의 여행",
+       "file": "오후반/백채민_한입의_여행.html",
+       "size": 5990451,
+       "ver": "v3.5",
+       "scenes": 13,
+       "dur": 162.7,
+       "audio": true
+      },
+      {
+       "name": "서민솔",
+       "title": "저마다의 만화경",
+       "file": "오후반/서민솔.html",
+       "size": 28938040,
+       "ver": "v3.5",
+       "scenes": 5,
+       "dur": 62.0,
+       "audio": true
+      },
+      {
+       "name": "성도원",
+       "title": "KATAMARI",
+       "file": "오후반/성도원_KATAMARI.html",
+       "size": 3772817,
+       "ver": "v3.4",
+       "scenes": 3,
+       "dur": 113.2,
+       "audio": true
+      },
+      {
+       "name": "송은서",
+       "title": "고흐가 바라본 시선에 대하여",
+       "file": "오후반/송은서_고흐가_바라본_시선에_대하여.html",
+       "size": 6486785,
+       "ver": "v3.5",
+       "scenes": 14,
+       "dur": 147.0,
+       "audio": true
+      },
+      {
+       "name": "안정희",
+       "title": "pollock all in one",
+       "file": "오후반/안정희_pollock_all_in_one.html",
+       "size": 4757157,
+       "ver": "",
+       "scenes": 0,
+       "dur": 0,
+       "audio": false,
+       "error": "3면 스튜디오 작품 파일이 아님"
+      },
+      {
+       "name": "이상록",
+       "title": "EIGENSINN",
+       "file": "오후반/이상록.html",
+       "size": 8514719,
+       "ver": "v3.2",
+       "scenes": 6,
+       "dur": 60.5,
+       "audio": true
+      },
+      {
+       "name": "이혁준",
+       "title": "최종화",
+       "file": "오후반/이혁준_최종화.html",
+       "size": 8637681,
+       "ver": "v3.5",
+       "scenes": 4,
+       "dur": 45.5,
+       "audio": true
+      },
+      {
+       "name": "티토바 아나스타시아",
+       "title": "MusicVideo",
+       "file": "오후반/티토바 아나스타시아_MusicVideo_3면스튜디오_v3 (5).html",
+       "size": 5929546,
+       "ver": "v3.2",
+       "scenes": 28,
+       "dur": 84.5,
+       "audio": true
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026.11.23",
    "label": "11월 23일",
