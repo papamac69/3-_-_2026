@@ -2,8 +2,314 @@
  "title": "2026년 모션그래픽2",
  "subtitle": "3면 몰입형 미디어아트 주차별 작품",
  "base": "",
- "updated": "2026-12-01 17:13",
+ "updated": "2026-12-07 16:44",
  "weeks": [
+  {
+   "id": "2026.12.7",
+   "label": "12월 7일",
+   "classes": [
+    {
+     "id": "오전반",
+     "works": [
+      {
+       "name": "김경난",
+       "title": "시선잠식",
+       "file": "오전반/김경난_시선잠식.html",
+       "size": 11608185,
+       "ver": "v3.8.2",
+       "scenes": 20,
+       "dur": 111.9,
+       "audio": true
+      },
+      {
+       "name": "김도현",
+       "title": "형태가 사라진 자리에서",
+       "file": "오전반/김도현_형태가_사라진_자리에서.html",
+       "size": 11762885,
+       "ver": "v3.8.2",
+       "scenes": 8,
+       "dur": 146.0,
+       "audio": true
+      },
+      {
+       "name": "김민욱",
+       "title": "year end",
+       "file": "오전반/김민욱_year_end.html",
+       "size": 7947742,
+       "ver": "v3.8.2",
+       "scenes": 1,
+       "dur": 57.6,
+       "audio": true
+      },
+      {
+       "name": "문지윤",
+       "title": "LAST SIGNAL",
+       "file": "오전반/문지윤_LAST_SIGNAL.html",
+       "size": 24253216,
+       "ver": "v3.4",
+       "scenes": 11,
+       "dur": 93.6,
+       "audio": true
+      },
+      {
+       "name": "박하은",
+       "title": "이름 작품제목",
+       "file": "오전반/박하은.html",
+       "size": 8171670,
+       "ver": "v3.8.2",
+       "scenes": 1,
+       "dur": 77.1,
+       "audio": true
+      },
+      {
+       "name": "서원미",
+       "title": "눈이 속는 순간",
+       "file": "오전반/서원미_눈이_속는_순간.html",
+       "size": 8943420,
+       "ver": "v3.8",
+       "scenes": 10,
+       "dur": 136.9,
+       "audio": true
+      },
+      {
+       "name": "이규안",
+       "title": "thehiddenangel",
+       "file": "오전반/이규안_thehiddenangel.html",
+       "size": 8947702,
+       "ver": "v3.8.2",
+       "scenes": 6,
+       "dur": 102.0,
+       "audio": true
+      },
+      {
+       "name": "이다진",
+       "title": "근원지",
+       "file": "오전반/이다진_근원지.html",
+       "size": 5137424,
+       "ver": "v3.8.2",
+       "scenes": 6,
+       "dur": 103.0,
+       "audio": true
+      },
+      {
+       "name": "이수빈",
+       "title": "출구없는전시실",
+       "file": "오전반/이수빈_출구없는전시실.html",
+       "size": 1489489,
+       "ver": "v3.4",
+       "scenes": 9,
+       "dur": 77.0,
+       "audio": false
+      },
+      {
+       "name": "이영경",
+       "title": "Liquid Prism",
+       "file": "오전반/이영경_Liquid_Prism.html",
+       "size": 5797160,
+       "ver": "v3.8",
+       "scenes": 8,
+       "dur": 120.1,
+       "audio": true
+      },
+      {
+       "name": "이태빈",
+       "title": "계절범죄",
+       "file": "오전반/이태빈_계절범죄.html",
+       "size": 6414105,
+       "ver": "v3.8.2",
+       "scenes": 10,
+       "dur": 103.0,
+       "audio": true
+      },
+      {
+       "name": "전하진",
+       "title": "순환",
+       "file": "오전반/전하진_순환.html",
+       "size": 4310467,
+       "ver": "v3",
+       "scenes": 12,
+       "dur": 106.0,
+       "audio": true
+      },
+      {
+       "name": "정예림",
+       "title": "",
+       "file": "오전반/정예림.html",
+       "size": 10191645,
+       "ver": "v3.5",
+       "scenes": 9,
+       "dur": 65.0,
+       "audio": true
+      },
+      {
+       "name": "조남주",
+       "title": "백룸",
+       "file": "오전반/조남주_백룸.html",
+       "size": 20105406,
+       "ver": "v3.8.2",
+       "scenes": 3,
+       "dur": 80.5,
+       "audio": true
+      },
+      {
+       "name": "최자인",
+       "title": "할로윈",
+       "file": "오전반/최자인_할로윈_v4.html",
+       "size": 6573391,
+       "ver": "v3.8.2",
+       "scenes": 5,
+       "dur": 55.0,
+       "audio": true
+      },
+      {
+       "name": "한사랑",
+       "title": "Perfect Strangers",
+       "file": "오전반/한사랑_Perfect_Strangers_v19.html",
+       "size": 5079090,
+       "ver": "v3.8",
+       "scenes": 25,
+       "dur": 152.4,
+       "audio": false
+      }
+     ]
+    },
+    {
+     "id": "오후반",
+     "works": [
+      {
+       "name": "권민경",
+       "title": "CANDY AND ANDY",
+       "file": "오후반/권민경_CANDY_AND_ANDY.html",
+       "size": 9806288,
+       "ver": "v3.8.2",
+       "scenes": 13,
+       "dur": 70.3,
+       "audio": true
+      },
+      {
+       "name": "김가빈",
+       "title": "동물농장",
+       "file": "오후반/김가빈_동물농장.html",
+       "size": 3301217,
+       "ver": "v3.8.2",
+       "scenes": 3,
+       "dur": 61.0,
+       "audio": true
+      },
+      {
+       "name": "김민표",
+       "title": "LOVE YA!",
+       "file": "오후반/김민표_LOVE_YA!.html",
+       "size": 9394216,
+       "ver": "v3.8.2",
+       "scenes": 4,
+       "dur": 56.0,
+       "audio": true
+      },
+      {
+       "name": "박지예",
+       "title": "KOLOK COLOK",
+       "file": "오후반/박지예_KOLOK_COLOK_v2.html",
+       "size": 2302107,
+       "ver": "v3.8.2",
+       "scenes": 6,
+       "dur": 92.0,
+       "audio": false
+      },
+      {
+       "name": "박현빈",
+       "title": "world.execute(me);",
+       "file": "오후반/박현빈_world.execute(me);.html",
+       "size": 7662361,
+       "ver": "v.",
+       "scenes": 11,
+       "dur": 162.7,
+       "audio": true
+      },
+      {
+       "name": "백채민",
+       "title": "모션그래픽2 한입의 여행",
+       "file": "오후반/백채민_모션그래픽2_한입의_여행.html",
+       "size": 6876678,
+       "ver": "v3.8.2",
+       "scenes": 13,
+       "dur": 123.2,
+       "audio": true
+      },
+      {
+       "name": "성도원",
+       "title": "KATAMARI",
+       "file": "오후반/성도원_KATAMARI.html",
+       "size": 3772817,
+       "ver": "v3.4",
+       "scenes": 3,
+       "dur": 113.2,
+       "audio": true
+      },
+      {
+       "name": "송은서",
+       "title": "고흐가 바라본 시선에 대하여",
+       "file": "오후반/송은서_고흐가_바라본_시선에_대하여.html",
+       "size": 12931371,
+       "ver": "v3.8.2",
+       "scenes": 13,
+       "dur": 179.0,
+       "audio": true
+      },
+      {
+       "name": "안정희",
+       "title": "잭슨폴록",
+       "file": "오후반/안정희_잭슨폴록_v1.html",
+       "size": 7396066,
+       "ver": "v3.5",
+       "scenes": 1,
+       "dur": 69.9,
+       "audio": true
+      },
+      {
+       "name": "이상록",
+       "title": "EIGENSINN",
+       "file": "오후반/이상록.html",
+       "size": 10424721,
+       "ver": "v3.8.2",
+       "scenes": 7,
+       "dur": 74.9,
+       "audio": true
+      },
+      {
+       "name": "이혁준",
+       "title": "최종화",
+       "file": "오후반/이혁준_최종화_v1.html",
+       "size": 1400199,
+       "ver": "v3.8.2",
+       "scenes": 5,
+       "dur": 85.6,
+       "audio": false
+      },
+      {
+       "name": "주예은",
+       "title": "이츠청록",
+       "file": "오후반/주예은_이츠청록_v1.html",
+       "size": 3782337,
+       "ver": "v3.8.2",
+       "scenes": 4,
+       "dur": 56.0,
+       "audio": true
+      },
+      {
+       "name": "최정원",
+       "title": "ERROR 통합본",
+       "file": "오후반/최정원_ERROR_통합본.html",
+       "size": 8910158,
+       "ver": "v3.8.2",
+       "scenes": 6,
+       "dur": 76.9,
+       "audio": true
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "2026.11.30",
    "label": "11월 30일",
