@@ -2,7 +2,7 @@
  "title": "2026년 모션그래픽2",
  "subtitle": "3면 몰입형 미디어아트 주차별 작품",
  "base": "",
- "updated": "2026-12-07 16:44",
+ "updated": "2026-12-07 16:49",
  "weeks": [
   {
    "id": "2026.12.7",
@@ -254,6 +254,16 @@
        "ver": "v3.8.2",
        "scenes": 13,
        "dur": 179.0,
+       "audio": true
+      },
+      {
+       "name": "아나스타시아",
+       "title": "full good till 2 minute",
+       "file": "오후반/아나스타시아_full good till 2 minute.html",
+       "size": 6126328,
+       "ver": "v3.2",
+       "scenes": 31,
+       "dur": 117.6,
        "audio": true
       },
       {
